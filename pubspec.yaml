@@ -1,0 +1,50 @@
+name: blood_bank_app
+description: A new Flutter project.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'  # ✅ bornes correctes
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icônes
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0
+
+  # Stockage local
+  shared_preferences: ^2.2.3
+  # flutter_secure_storage: ^9.0.0
+
+  # Firebase
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.13.6
+  firebase_auth: ^4.15.2
+  firebase_messaging: ^14.7.15
+  image_picker: ^1.0.5
+  firebase_storage: ^11.5.6
+  url_launcher: ^6.1.10
+
+  # Graphiques
+  fl_chart: ^0.65.0
+
+  # Outils divers
+  intl: ^0.18.1
+  file_picker: ^8.0.3   # ✅ version compatible
+
+  # Notifications (version stable sans bug de compilation)
+  flutter_local_notifications: ^17.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - assets/default_avatar.png
